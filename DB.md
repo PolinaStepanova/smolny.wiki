@@ -28,17 +28,17 @@
 ## login (char)
 ## password (varchar)
 
-# 5s Students
+# 5. Students
 ## id
 ## users_id (int)
 ## year of studying  (int)
-## mon: (char)
-## 9.10-10.40 (time)
-## 11.00-12.30(time)
-## 13.00-14.30(time)
-## 14.50-16.20(time)
-## 16.40-18.10(time)
-## 18.30-20.00(time)
+## mon 9.10-10.40 (tinyint)
+## mon 11.00-12.30(tinyint)
+## mon 13.00-14.30(tinyint)
+## mon 14.50-16.20(tinyint)
+## mon 16.40-18.10(tinyint)
+## mon 18.30-20.00(tinyint)
+...
 ## tue: (char)
 ## 9.10-10.40 (time)
 ## 11.00-12.30(time)
